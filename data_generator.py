@@ -52,9 +52,19 @@ def generate_products(num_products):
     """Generate sample product data"""
     product_categories = ['Electronics', 'Clothing', 'Food', 'Furniture', 'Books']
     
+    # Use a combination of adjective and noun for product names
+    product_names = []
+    for _ in range(num_products):
+        adjective = fake.word()
+        noun = random.choice(['Chair', 'Table', 'Lamp', 'Desk', 'Phone', 'Computer', 
+                             'Tablet', 'Monitor', 'Keyboard', 'Headphones', 'Speaker',
+                             'Shirt', 'Pants', 'Jacket', 'Shoes', 'Hat', 'Bag', 'Watch',
+                             'Food Processor', 'Blender', 'Toaster', 'Microwave', 'Refrigerator'])
+        product_names.append(f"{adjective.capitalize()} {noun}")
+    
     product_data = {
         'product_id': [f'P{i:03d}' for i in range(1, num_products + 1)],
-        'product_name': [fake.unique.product_name() for _ in range(num_products)],
+        'product_name': product_names,
         'category': [random.choice(product_categories) for _ in range(num_products)],
         'unit_price': [round(random.uniform(10, 1000), 2) for _ in range(num_products)],
         'supplier': [fake.company() for _ in range(num_products)]
