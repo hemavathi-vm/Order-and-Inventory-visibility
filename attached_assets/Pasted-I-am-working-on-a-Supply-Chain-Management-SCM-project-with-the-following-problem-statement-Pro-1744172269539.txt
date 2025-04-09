@@ -1,0 +1,52 @@
+I am working on a Supply Chain Management (SCM) project with the following problem statement:
+
+Problem Statement (P1): 
+"Difficulty in tracking and monitoring orders and shipments, spotting delays and bottlenecks, and managing inventory levels."
+
+My objective is to build a complete end-to-end solution that includes:
+1. Sample dataset generation
+2. Data structure/schema design
+3. Interactive dashboard development using Python (preferably with Dash or Streamlit)
+4. Basic machine learning integration (optional but preferred) like demand forecasting or anomaly detection
+5. A clear explanation and documentation of each step
+
+Please help me by providing all of the following:
+
+### 1. Problem Analysis
+- Short explanation of the SCM problem and its business impact
+- What SCM areas are covered: (Inventory Management, Order Tracking, Logistics)
+
+### 2. Data Design
+- Define a logical schema with tables like:
+  - Orders: order_id, product_id, customer_id, order_date, delivery_date, delivery_status
+  - Inventory: product_id, product_name, quantity_in_stock, reorder_level
+  - Shipments: shipment_id, order_id, shipped_date, expected_delivery_date, current_status
+- Explain relationships between tables
+
+### 3. Python Code to Generate Sample Dataset
+- Use `pandas` or `faker` to simulate 100–200 rows for each table
+- Simulate delays, low stock, fulfilled and unfulfilled orders
+
+### 4. Interactive Dashboard
+- Use **Streamlit** or **Dash** to:
+  - Display KPIs (e.g., total orders, delayed orders, inventory status)
+  - Include charts: bar chart for stock levels, pie chart for order status, line chart for delivery delays
+  - Add filters (e.g., by product, status, date)
+
+### 5. Machine Learning (optional but preferred)
+- Simple model for:
+  - Demand forecasting using historical orders (e.g., linear regression or ARIMA)
+  - Anomaly detection for delivery delays (e.g., Isolation Forest or threshold-based alerting)
+- Include code, explanation, and show results on the dashboard if possible
+
+### 6. Report and Presentation
+- A markdown or text summary of:
+  - Problem overview
+  - Data structure explanation
+  - Description of dashboard features
+  - ML model explanation
+  - Insights derived
+- Slide titles for a 10-minute presentation
+
+Ensure all code is modular and well-commented. Also provide installation commands or requirements.txt for any Python libraries used.
+
