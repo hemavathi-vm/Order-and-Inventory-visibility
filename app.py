@@ -16,7 +16,7 @@ from models import DemandForecaster, AnomalyDetector
 
 # Set page configuration
 st.set_page_config(
-    page_title="Supply Chain Management Dashboard",
+    page_title="Order and Inventory visibility",
     page_icon="🚚",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -37,7 +37,7 @@ if 'data' not in st.session_state:
     st.session_state.anomaly_results = None
 
 # Main title
-st.title("Supply Chain Management Dashboard")
+st.title("Order and Inventory visibility")
 
 # Sidebar
 st.sidebar.header("Filters and Controls")

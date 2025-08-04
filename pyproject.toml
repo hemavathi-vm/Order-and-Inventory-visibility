@@ -1,7 +1,6 @@
 [project]
-name = "repl-nix-workspace"
+name = "Order and Inventory visibility"
 version = "0.1.0"
-description = "Add your description here"
 requires-python = ">=3.11"
 dependencies = [
     "faker>=37.1.0",
